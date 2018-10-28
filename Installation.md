@@ -11,6 +11,6 @@ Open up the `.zip` file, then copy the `VoiceGPS` folder inside it to your FXSer
 Open up your server config file and add `start VoiceGPS` to the bottom of the file.
 
 ## Step 4 (Optional)
-Download any translations you want from [here](https://github.com/davwheat/VoiceGPS-FiveM/tree/master/_Translations). Open these and replace the `audio` folder in the `VoiceGPS\html` directory.
+Download any translations you want from [here](https://github.com/davwheat/VoiceGPS-FiveM/tree/master/_Translations). Open these and replace the `audio` folder in the `VoiceGPS\html` directory as shown below.
 
-![](https://puu.sh/BSo6k/4c8c0abc18.mp4)
+![](https://puu.sh/BSogN/cf9df19dbe.gif)
