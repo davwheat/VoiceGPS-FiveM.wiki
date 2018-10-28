@@ -13,4 +13,4 @@ Open up your server config file and add `start VoiceGPS` to the bottom of the fi
 ## Step 4 (Optional)
 Download any translations you want from [here](https://github.com/davwheat/VoiceGPS-FiveM/tree/master/_Translations). Open these and replace the `audio` folder in the `VoiceGPS\html` directory as shown below.
 
-![](https://puu.sh/BSogN/cf9df19dbe.gif)
+![](https://puu.sh/BSoiR/6eeedd6137.gif)
